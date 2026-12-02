@@ -1,0 +1,73 @@
+/* Estilo geral */
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Título principal */
+#cabecalho {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Título da página */
+h1 {
+    color: #559BC5;
+}
+
+/* Títulos das seções */
+h2 {
+    color: #174F78;
+}
+
+/* Subtítulos */
+h3 {
+    color: #23658F;
+}
+
+/* Espaçamento das seções */
+section {
+    margin: 20px;
+}
+
+/* Espaçamento das listas */
+li {
+    margin-bottom: 5px;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #559BC5;
+    color: white;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid black;
+}
+
+/* Rodapé */
+#rodape {
+    text-align: center;
+    background-color: #174F78;
+    color: white;
+    padding: 10px;
+}
+
+/* Ajuste para telas menores */
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    section {
+        margin: 10px;
+    }
+}
